@@ -23,7 +23,7 @@ Digital streaming platforms have revolutionized how musical trends and artistic 
 ## 📁 Repository Structure
 
 ```text
-taylor-swift-spotify-eda/
+spotify-catalog-eda/
 │── eda_final_project.py                # Exploratory Data Analysis Pipeline, Visualizations & Metrics
 │── taylor_swift_spotify.csv            # Raw Spotify Dataset (582 records, 18 columns)
 │── EDA Final Project Kerem Bar.pdf     # Comprehensive EDA Academic Research Report
@@ -123,8 +123,8 @@ This EDA directly informs future machine learning tasks by establishing explicit
 
 1. **Clone the repository and enter the directory:**
 ```bash
-git clone https://github.com/Kerem-Bar/taylor-swift-spotify-eda.git
-cd taylor-swift-spotify-eda
+git clone https://github.com/Kerem-Bar/spotify-catalog-eda.git
+cd spotify-catalog-eda
 ```
 
 2. **Install dependencies:**
